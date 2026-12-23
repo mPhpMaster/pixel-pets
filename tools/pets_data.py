@@ -552,6 +552,38 @@ PETS["frog"] = dict(
     ]),
 )
 
+_chi = [
+    ".......KK.....KK",
+    ".......KBK...KBK",
+    ".......KBNK.KNBK",
+    ".......KBNAKANBK",
+    "........KAAAAAK.",
+    ".K.....KAAAAWEAK",
+    "KAK....KAAAAEEAK",
+    "KAK....KAAAAAAAN",
+    ".KAK....KAAAAKK.",
+    "..KAKKKKKSSSSK..",
+    "...KAAASHSSHHK..",
+    "...KAAASHHHHHK..",
+    "...KAAASHSHHK...",
+    "...KAKKKKKKAK...",
+]
+PETS["chihuahua"] = dict(
+    label="Chihuahua", ar="شيواوا", treats=["🦴", "🍗"],
+    sounds={"en": ["Yip!", "*shivers*", "🦴?", "♥"], "ar": ["هاو!", "*يرتجف*", "🦴؟", "♥"]},
+    speed=1.2, bounce=1, head=8, eyes=[(12, 5), (13, 5), (12, 6), (13, 6)],
+    palettes={
+        "sweater": dict(swatch="#f2b632", K="#6b4a3a", A="#fffaf0", B="#f0c9a0", N="#ff9eb0", W="#ffffff", E="#1b1210", S="#f2b632", H="#3f638c"),
+        "harness": dict(swatch="#2f8a62", K="#6b4a3a", A="#fffaf0", B="#e8b878", N="#ff9eb0", W="#ffffff", E="#1b1210", S="#fffaf0", H="#2f8a62"),
+        "fawn": dict(swatch="#e8bd88", K="#5a3a22", A="#e8bd88", B="#c9935a", N="#ff9eb0", W="#ffffff", E="#1b1210", S="#e8bd88", H="#d9607f"),
+    },
+    sprites=dict(
+        idle=_chi + ["...KAK....KAK...", "...KK.....KK...."],
+        move1=_chi + ["..KAK......KAK..", "..KK.......KK..."],
+        move2=_chi + ["....KAK..KAK....", "....KK...KK....."],
+    ),
+)
+
 for _k in ("hamster", "panda", "fox", "frog"):  # placeholders, replaced in pets_walk.py
     PETS[_k]["sprites"]["move1"] = PETS[_k]["sprites"]["idle"]
     PETS[_k]["sprites"]["move2"] = PETS[_k]["sprites"]["idle"]
@@ -584,7 +616,7 @@ _install_heroes(PETS)
 
 ORDER = ["cat", "dog", "cockatiel", "hamster", "rabbit", "panda", "fox", "capybara",
          "hedgehog", "lamb", "piglet", "duckling", "frog", "turtle", "penguin", "sparrow", "fish",
-         "bear", "corgi", "mouse", "unicorn", "koala", "owl",
+         "bear", "corgi", "chihuahua", "mouse", "unicorn", "koala", "owl",
          "magical-girl", "ninja", "neko-girl", "samurai", "little-witch",
          "kitsune", "shrine-maiden", "student", "mecha-pilot", "dragon-princess", "robot",
          "pirate", "astronaut", "chef", "knight", "ghost", "superhero"]

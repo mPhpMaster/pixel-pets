@@ -29,6 +29,7 @@ Tiny, cute pixel-art pets and chibi characters that follow your cursor around th
 | 🐟 Fish | سمكة | goldfish · blue-tang · clownfish | 🦐 |
 | 🐻 Bear Cub | دبدوب | brown · polar · honey | 🍯 🐟 |
 | 🐕 Corgi | كورجي | red · tricolor · cream | 🦴 🧀 |
+| 🐕‍🦺 Chihuahua | شيواوا | sweater · harness · fawn | 🦴 🍗 |
 | 🐭 Mouse | فأر صغير | grey · white · brown | 🧀 |
 | 🦄 Unicorn | يونيكورن | classic · lavender · mint | 🍬 🌈 |
 | 🐨 Koala | كوالا | grey · brown · pink | 🌿 |
@@ -38,7 +39,7 @@ Tiny, cute pixel-art pets and chibi characters that follow your cursor around th
 
 <p align="center"><img src="preview.png" width="466" alt="Every pet and character in every color"></p>
 
-Each pet has its own animation for moving: cats, dogs, corgis, bears, foxes, pandas, hamsters, mice, unicorns, capybaras, hedgehogs, lambs, piglets and turtles **walk with their legs**, the rabbit and frog **hop**, penguins, koalas and ducklings **waddle**, the birds and the owl **flap their wings**, and the fish **swims**.
+Each pet has its own animation for moving: cats, dogs, corgis, chihuahuas, bears, foxes, pandas, hamsters, mice, unicorns, capybaras, hedgehogs, lambs, piglets and turtles **walk with their legs**, the rabbit and frog **hop**, penguins, koalas and ducklings **waddle**, the birds and the owl **flap their wings**, and the fish **swims**.
 
 ## Anime characters
 
@@ -80,7 +81,7 @@ Classic character types, all original designs:
 ## Features
 
 - **Click any pet** to open its menu:
-  - **Pet**: pick from 3 tabs: 🐾 23 animals, ✨ 11 anime characters, 🎭 6 classic characters
+  - **Pet**: pick from 3 tabs: 🐾 24 animals, ✨ 11 anime characters, 🎭 6 classic characters
   - **Color**: 3–4 color variants per animal
   - **Size**: S, M, L, XL
   - **Speed**: 🐢 slow, 🚶 normal, ⚡ fast
@@ -123,7 +124,7 @@ To choose the starting pet, add data attributes (all optional):
 
 | Attribute | Values |
 |---|---|
-| `data-pet` | `cat` `dog` `cockatiel` `hamster` `rabbit` `panda` `fox` `capybara` `hedgehog` `lamb` `piglet` `duckling` `frog` `turtle` `penguin` `sparrow` `fish` `bear` `corgi` `mouse` `unicorn` `koala` `owl` `magical-girl` `ninja` `neko-girl` `samurai` `little-witch` `kitsune` `shrine-maiden` `student` `mecha-pilot` `dragon-princess` `robot` `pirate` `astronaut` `chef` `knight` `ghost` `superhero` |
+| `data-pet` | `cat` `dog` `cockatiel` `hamster` `rabbit` `panda` `fox` `capybara` `hedgehog` `lamb` `piglet` `duckling` `frog` `turtle` `penguin` `sparrow` `fish` `bear` `corgi` `chihuahua` `mouse` `unicorn` `koala` `owl` `magical-girl` `ninja` `neko-girl` `samurai` `little-witch` `kitsune` `shrine-maiden` `student` `mecha-pilot` `dragon-princess` `robot` `pirate` `astronaut` `chef` `knight` `ghost` `superhero` |
 | `data-color` | see the table above |
 | `data-size` | `S` `M` `L` `XL` |
 | `data-speed` | `slow` `normal` `fast` |
