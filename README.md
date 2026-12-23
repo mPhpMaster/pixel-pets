@@ -29,7 +29,7 @@ Tiny, cute pixel-art pets and chibi characters that follow your cursor around th
 | 🐟 Fish | سمكة | goldfish · blue-tang · clownfish | 🦐 |
 | 🐻 Bear Cub | دبدوب | brown · polar · honey | 🍯 🐟 |
 | 🐕 Corgi | كورجي | red · tricolor · cream | 🦴 🧀 |
-| 🐕‍🦺 Chihuahua | شيواوا | sweater · harness · fawn | 🦴 🍗 |
+| 🐕‍🦺 Sunny | صني | sweater · harness · fawn | 🦴 🍗 |
 | 🐭 Mouse | فأر صغير | grey · white · brown | 🧀 |
 | 🦄 Unicorn | يونيكورن | classic · lavender · mint | 🍬 🌈 |
 | 🐨 Koala | كوالا | grey · brown · pink | 🌿 |
@@ -39,7 +39,7 @@ Tiny, cute pixel-art pets and chibi characters that follow your cursor around th
 
 <p align="center"><img src="preview.png" width="466" alt="Every pet and character in every color"></p>
 
-Each pet has its own animation for moving: cats, dogs, corgis, chihuahuas, bears, foxes, pandas, hamsters, mice, unicorns, capybaras, hedgehogs, lambs, piglets and turtles **walk with their legs**, the rabbit and frog **hop**, penguins, koalas and ducklings **waddle**, the birds and the owl **flap their wings**, and the fish **swims**.
+Each pet has its own animation for moving: cats, dogs, corgis, Sunny, bears, foxes, pandas, hamsters, mice, unicorns, capybaras, hedgehogs, lambs, piglets and turtles **walk with their legs**, the rabbit and frog **hop**, penguins, koalas and ducklings **waddle**, the birds and the owl **flap their wings**, and the fish **swims**.
 
 ## Anime characters
 
@@ -113,18 +113,18 @@ Classic character types, all original designs:
 
 ### On your site
 ```html
-<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.9.0/pets.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.11.0/pets.js"></script>
 ```
 
 To choose the starting pet, add data attributes (all optional):
 ```html
-<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.9.0/pets.js"
+<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.11.0/pets.js"
         data-pet="cat" data-color="black" data-size="L" data-speed="fast" data-talk="true" data-lang="en" data-scroll="screen" data-night="true"></script>
 ```
 
 | Attribute | Values |
 |---|---|
-| `data-pet` | `cat` `dog` `cockatiel` `hamster` `rabbit` `panda` `fox` `capybara` `hedgehog` `lamb` `piglet` `duckling` `frog` `turtle` `penguin` `sparrow` `fish` `bear` `corgi` `chihuahua` `mouse` `unicorn` `koala` `owl` `magical-girl` `ninja` `neko-girl` `samurai` `little-witch` `kitsune` `shrine-maiden` `student` `mecha-pilot` `dragon-princess` `robot` `pirate` `astronaut` `chef` `knight` `ghost` `superhero` |
+| `data-pet` | `cat` `dog` `cockatiel` `hamster` `rabbit` `panda` `fox` `capybara` `hedgehog` `lamb` `piglet` `duckling` `frog` `turtle` `penguin` `sparrow` `fish` `bear` `corgi` `sunny` `mouse` `unicorn` `koala` `owl` `magical-girl` `ninja` `neko-girl` `samurai` `little-witch` `kitsune` `shrine-maiden` `student` `mecha-pilot` `dragon-princess` `robot` `pirate` `astronaut` `chef` `knight` `ghost` `superhero` |
 | `data-color` | see the table above |
 | `data-size` | `S` `M` `L` `XL` |
 | `data-speed` | `slow` `normal` `fast` |
@@ -146,7 +146,7 @@ Works even on strict-CSP sites like GitHub, because it doesn't use `eval` or loa
 
 You can also load the minified build from the CDN:
 ```html
-<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.9.0/pets.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/mPhpMaster/pixel-pets@v1.11.0/pets.min.js"></script>
 ```
 
 ### JavaScript API

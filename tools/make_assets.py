@@ -37,7 +37,8 @@ def preview():
     W = label_w + maxp * cell + 8; H = len(PETS) * cell + 3 * hdr + 8
     img = Image.new("RGB", (W, H), "#ffffff"); d = ImageDraw.Draw(img)
     bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    font = ImageFont.truetype(bold, 15); big = ImageFont.truetype(bold, 17)
+    face = lambda n: ImageFont.truetype(bold, n) if os.path.exists(bold) else ImageFont.load_default(n)
+    font = face(15); big = face(17)
     y0 = 4
     for title, keys in (("Pets", pets), ("Anime", anime), ("Characters", heroes)):
         d.text((10, y0 + 6), title.upper(), fill="#8a7f6a", font=big); y0 += hdr

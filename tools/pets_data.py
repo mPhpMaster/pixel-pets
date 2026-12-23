@@ -568,8 +568,8 @@ _chi = [
     "...KAAASHSHHK...",
     "...KAKKKKKKAK...",
 ]
-PETS["chihuahua"] = dict(
-    label="Chihuahua", ar="شيواوا", treats=["🦴", "🍗"],
+PETS["sunny"] = dict(
+    label="Sunny", ar="صني", treats=["🦴", "🍗"],
     sounds={"en": ["Yip!", "*shivers*", "🦴?", "♥"], "ar": ["هاو!", "*يرتجف*", "🦴؟", "♥"]},
     speed=1.2, bounce=1, head=8, eyes=[(12, 5), (13, 5), (12, 6), (13, 6)],
     palettes={
@@ -616,7 +616,7 @@ _install_heroes(PETS)
 
 ORDER = ["cat", "dog", "cockatiel", "hamster", "rabbit", "panda", "fox", "capybara",
          "hedgehog", "lamb", "piglet", "duckling", "frog", "turtle", "penguin", "sparrow", "fish",
-         "bear", "corgi", "chihuahua", "mouse", "unicorn", "koala", "owl",
+         "bear", "corgi", "sunny", "mouse", "unicorn", "koala", "owl",
          "magical-girl", "ninja", "neko-girl", "samurai", "little-witch",
          "kitsune", "shrine-maiden", "student", "mecha-pilot", "dragon-princess", "robot",
          "pirate", "astronaut", "chef", "knight", "ghost", "superhero"]
